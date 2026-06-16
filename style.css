@@ -1,0 +1,58 @@
+/* Styling the body to center everything nicely on the screen */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container styling with top margin spacing */
+.container {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+h1 {
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* Fixed width, height, and default background color for the box */
+#color-box {
+    width: 250px;
+    height: 250px;
+    background-color: #34495e;
+    margin: 0 auto 25px auto;
+    border-radius: 8px;
+    transition: background-color 0.3s ease; /* Smooth color transition */
+    border: 2px solid #e0e0e0;
+}
+
+/* Visually appealing and easily clickable button */
+#change-color-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #2ecc71;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+/* Subtle hover and active states for better UX */
+#change-color-btn:hover {
+    background-color: #27ae60;
+}
+
+#change-color-btn:active {
+    transform: scale(0.98);
+}
